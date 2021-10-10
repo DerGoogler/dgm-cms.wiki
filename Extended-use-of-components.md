@@ -1,4 +1,3 @@
-# Extended use of components
 Here can you find all extended attrs of the components
 
 ## Options
