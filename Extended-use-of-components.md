@@ -45,6 +45,8 @@ Here is a preview
 Here is a preview
 ```jsx
 <Video src="/pages/videos/491746339253_status_6b3881efba404332958413c12a053dc5.mp4">
+{/*for youtube videos*/}
+<Video src="https://www.youtube.com/watch?v=vF3rjUoerjQ" type="video/youtube"/>
 ```
 
 - `src` default and is needed
